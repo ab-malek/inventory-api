@@ -1,3 +1,4 @@
+
 # Grocery Inventory API
 
 ASP.NET Core Web API backend for a grocery inventory and checkout system.
